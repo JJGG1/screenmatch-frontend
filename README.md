@@ -2,26 +2,64 @@
 
 # Front-end da aplicação ScreenMatch
 
-Esta es la aplicacion Front-end que será utilizada en el curso.
+Esta é a aplicação **Front-end** do projeto **ScreenMatch**, que exibe filmes e séries a partir dos dados fornecidos por uma API backend.
 
-Fue desarrollada por [Monica Hillman](https://cursos.alura.com.br/user/monicahillman)
+**Importante**: Este repositório é **apenas para o front-end**, ou seja, a parte visual da aplicação. O **backend** (API) precisa estar rodando separadamente para que o front-end consiga se conectar e obter os dados dinâmicos de filmes e séries.
 
-Para visualizar la misma, puede descargarla o clonar el projeto, abrala con VS Code
+A aplicação foi desenvolvida no curso da [Alura](https://www.alura.com.br/), conduzido por [Monica Hillman](https://cursos.alura.com.br/user/monicahillman).
 
-Caso no pueda, instale la extensión *Live Server*.
+## Como rodar o projeto localmente
 
-Hecho esto, clic con el boton derecho en el archivo **index.html** y elija "Open with Live Server".
+### 1. Clonar o repositório
 
-Al principio, en caso su API aún no este desarrollada el contenido que vera será este de aquí:
+Primeiro, clone este repositório para a sua máquina local:
+
+```bash
+git clone https://github.com/usuario/frontend-repo.git
+```
+
+## 2. Abrir no VS Code
+
+Para visualizar o projeto localmente, abra a pasta do projeto no **VS Code**.
+
+## 3. Instalar a extensão *Live Server*
+
+Se você não tem a extensão **Live Server** instalada, você pode instalá-la diretamente do [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer).
+
+## 4. Executar o projeto
+
+Após instalar o **Live Server**, clique com o botão direito no arquivo `index.html` e selecione **"Open with Live Server"** para abrir o projeto no navegador.
+
+## 5. Conectar com o Backend
+
+Este front-end foi projetado para consumir dados de uma API **backend** (como a API que você desenvolveu no curso). Para que a aplicação funcione corretamente, o **backend** precisa estar rodando e acessível.
+
+Você pode seguir as instruções do repositório do [backend](https://github.com/JJGG1/screenmatch-backend) para rodá-lo localmente.
+
+
+## O que você verá ao iniciar
+
+Se a API ainda não estiver implementada, o conteúdo exibido será o seguinte:
 
 ![image](https://github.com/jacqueline-oliveira/3356-java-web-front/assets/66698429/b059bf8b-df40-4a51-8a27-9d1058305955)
 
+Este é o template inicial, que contém os elementos básicos da interface.
 
-Después de completar el curso, tu proyecto estará completo, con las series registradas y la API con las rutas listas. Por lo tanto, la aplicación mostrará los datos, similares a los siguientes:
+## Como o Front-end funciona
 
+Após completar o curso e conectar a API backend com as rotas configuradas, a aplicação exibirá os dados em tempo real. Aqui está um exemplo de como a aplicação ficará com os dados da API:
 
 ![image](https://github.com/jacqueline-oliveira/3356-java-web-front/assets/66698429/00670340-c0fd-4035-b01a-af25aeff28a0)
 
+A lista de filmes e séries será carregada da base de dados gerenciada pela API.
 
+## Tecnologias Utilizadas
 
-# Buenos estudos!
+- **HTML** para estruturação da página
+- **CSS** para estilização
+- **JavaScript** para lógica de interatividade
+- **Live Server** para visualização local em tempo real
+
+## Contribuição
+
+Se você deseja contribuir com este projeto, fique à vontade para abrir issues ou pull requests!
